@@ -1,0 +1,10 @@
+{
+  "description": "A digital-first fintech platform for people and businesses in Lagos to manage everyday finances with a clear, modern experience.",
+  "robots": {
+    "index": false
+  },
+  "accessibility": {
+    "addBypassLinks": false,
+    "ignoreReducedMotion": false
+  }
+}
